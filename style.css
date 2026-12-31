@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+} 
+
+div{
+  
+  margin: 10vh 25vw ;
+  width: 50vw;
+}
+
+img{
+    width: 100vh;
+    height: 50vh;
+    display: block;
+}
+
+button{
+    width: 100vh;
+    height: 6vh;
+    font-size: large;
+    background:linear-gradient(to right, yellow, green);
+    display: block;
+    color: aliceblue;
+
+}
+
+div{
+    box-sizing: border-box;
+}
